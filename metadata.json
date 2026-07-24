@@ -1,0 +1,6 @@
+{
+  "name": "CareCircle",
+  "description": "Care Connected. Life Supported. Connect family caregivers with a licensed nurse through symptom triage, a shared care log, and family visibility.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

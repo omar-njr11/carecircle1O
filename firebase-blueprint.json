@@ -1,0 +1,50 @@
+{
+  "entities": {
+    "users": {
+      "title": "User Profile",
+      "description": "User credentials and preference configuration",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string" },
+        "displayName": { "type": "string" },
+        "photoUrl": { "type": "string" },
+        "role": { "type": "string" },
+        "createdAt": { "type": "string" }
+      }
+    },
+    "careLogs": {
+      "title": "Care Log Entry",
+      "description": "Patient care notes, symptoms, medications, and routine logs",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "content": { "type": "string" },
+        "entryType": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "urgent": { "type": "boolean" }
+      }
+    },
+    "reminders": {
+      "title": "Medication Reminder",
+      "description": "Medication schedule and daily status tracking",
+      "properties": {
+        "id": { "type": "string" },
+        "medName": { "type": "string" },
+        "dose": { "type": "string" },
+        "timeOfDay": { "type": "string" },
+        "status": { "type": "string" }
+      }
+    },
+    "messages": {
+      "title": "Care Communication Message",
+      "description": "Messages exchanged between family caregivers and nurses",
+      "properties": {
+        "id": { "type": "string" },
+        "content": { "type": "string" },
+        "senderName": { "type": "string" },
+        "type": { "type": "string" },
+        "createdAt": { "type": "string" }
+      }
+    }
+  }
+}
